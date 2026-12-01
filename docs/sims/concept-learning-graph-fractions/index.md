@@ -1,9 +1,9 @@
 ---
 title: Sample Concept Learning Graph — Fractions
 description: Interactive vis-network learning graph for fractions showing prerequisite dependencies and why concept ordering matters for adaptive content sequencing.
-image: /sims/concept-learning-graph-fractions/concept-learning-graph-fractions.png
-og:image: /sims/concept-learning-graph-fractions/concept-learning-graph-fractions.png
-twitter:image: /sims/concept-learning-graph-fractions/concept-learning-graph-fractions.png
+image: sims/concept-learning-graph-fractions/concept-learning-graph-fractions.png
+og:image: sims/concept-learning-graph-fractions/concept-learning-graph-fractions.png
+twitter:image: sims/concept-learning-graph-fractions/concept-learning-graph-fractions.png
 social:
    cards: false
 quality_score: 0

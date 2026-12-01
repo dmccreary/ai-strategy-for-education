@@ -251,7 +251,7 @@ This kind of authentic uncertainty is not a weakness. It is, paradoxically, a tr
 For AI communication specifically, authentic uncertainty also models the epistemic attitude that education leaders want to cultivate in their communities: the willingness to engage with difficult questions without requiring premature resolution, to hold complexity without collapsing it into false simplicity, and to remain curious rather than defensive when challenged.
 
 !!! mascot-encourage "Sage on the Courage to Not Know"
-    ![Sage encouraging](../../img/mascot/encourage.png){ class="mascot-admonition-img" }
+    ![Sage encouraging](../../img/mascot/encouraging.png){ class="mascot-admonition-img" }
     If someone in your community asks a question about AI that you cannot answer, saying "I don't know — and here is how we will find out together" is more credible than saying something that sounds confident but is wrong. The leaders who build the most durable community trust around AI are the ones who demonstrate honest inquiry, not flawless expertise.
 
 ## Putting It Together — The AI Conversation Framework

@@ -1,9 +1,9 @@
 ---
 title: Interactive Risk Register
 description: Interactive p5.js risk register for plotting institutional AI risks on a likelihood-impact matrix and spotting which need urgent mitigation.
-image: /sims/risk-register-matrix/risk-register-matrix.png
-og:image: /sims/risk-register-matrix/risk-register-matrix.png
-twitter:image: /sims/risk-register-matrix/risk-register-matrix.png
+image: sims/risk-register-matrix/risk-register-matrix.png
+og:image: sims/risk-register-matrix/risk-register-matrix.png
+twitter:image: sims/risk-register-matrix/risk-register-matrix.png
 social:
    cards: false
 quality_score: 0

@@ -1,9 +1,9 @@
 ---
 title: SWOT Analysis Framework
 description: Interactive p5.js SWOT builder for generating an institution-specific analysis of strengths, weaknesses, opportunities, and threats.
-image: /sims/swot-analysis-builder/swot-analysis-builder.png
-og:image: /sims/swot-analysis-builder/swot-analysis-builder.png
-twitter:image: /sims/swot-analysis-builder/swot-analysis-builder.png
+image: sims/swot-analysis-builder/swot-analysis-builder.png
+og:image: sims/swot-analysis-builder/swot-analysis-builder.png
+twitter:image: sims/swot-analysis-builder/swot-analysis-builder.png
 social:
    cards: false
 quality_score: 0

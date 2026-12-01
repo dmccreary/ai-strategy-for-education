@@ -1,9 +1,9 @@
 ---
 title: Build vs. Buy Decision Framework
 description: Interactive vis-network decision tree for tracing an AI use case through the build vs. buy framework to a justified recommendation.
-image: /sims/build-vs-buy-framework/build-vs-buy-framework.png
-og:image: /sims/build-vs-buy-framework/build-vs-buy-framework.png
-twitter:image: /sims/build-vs-buy-framework/build-vs-buy-framework.png
+image: sims/build-vs-buy-framework/build-vs-buy-framework.png
+og:image: sims/build-vs-buy-framework/build-vs-buy-framework.png
+twitter:image: sims/build-vs-buy-framework/build-vs-buy-framework.png
 social:
    cards: false
 quality_score: 0

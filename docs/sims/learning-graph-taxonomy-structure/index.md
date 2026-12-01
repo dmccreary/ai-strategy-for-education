@@ -1,9 +1,9 @@
 ---
 title: Learning Graph Taxonomy Structure
 description: Interactive vis-network diagram of learning graph structure — nodes, edges, and taxonomy — showing how taxonomy groups organize concept clusters.
-image: /sims/learning-graph-taxonomy-structure/learning-graph-taxonomy-structure.png
-og:image: /sims/learning-graph-taxonomy-structure/learning-graph-taxonomy-structure.png
-twitter:image: /sims/learning-graph-taxonomy-structure/learning-graph-taxonomy-structure.png
+image: sims/learning-graph-taxonomy-structure/learning-graph-taxonomy-structure.png
+og:image: sims/learning-graph-taxonomy-structure/learning-graph-taxonomy-structure.png
+twitter:image: sims/learning-graph-taxonomy-structure/learning-graph-taxonomy-structure.png
 social:
    cards: false
 quality_score: 0

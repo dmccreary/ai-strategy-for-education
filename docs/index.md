@@ -2,6 +2,8 @@
 title: 'AI Strategy for Education'
 description: 'A free, open-source intelligent textbook for K-12 and higher-education leaders on building and deploying an AI strategy — complete with interactive MicroSims, a 221-concept learning graph, quizzes, and a full glossary.'
 image: img/cover.png
+social:
+   cards: false
 ---
 
 # AI Strategy for Education

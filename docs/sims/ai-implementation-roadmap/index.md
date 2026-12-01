@@ -1,9 +1,9 @@
 ---
 title: AI Strategy Implementation Roadmap
 description: Interactive vis-timeline roadmap for a phased AI strategy implementation showing dependencies, owners, and sequencing logic.
-image: /sims/ai-implementation-roadmap/ai-implementation-roadmap.png
-og:image: /sims/ai-implementation-roadmap/ai-implementation-roadmap.png
-twitter:image: /sims/ai-implementation-roadmap/ai-implementation-roadmap.png
+image: sims/ai-implementation-roadmap/ai-implementation-roadmap.png
+og:image: sims/ai-implementation-roadmap/ai-implementation-roadmap.png
+twitter:image: sims/ai-implementation-roadmap/ai-implementation-roadmap.png
 social:
    cards: false
 quality_score: 0

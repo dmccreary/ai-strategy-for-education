@@ -1,9 +1,9 @@
 ---
 title: Traditional vs. Alpha School Day Structure
 description: Interactive vis-timeline comparing time allocation in a traditional school day to the Alpha school model, showing which activities shift, disappear, or expand.
-image: /sims/school-day-comparison-timeline/school-day-comparison-timeline.png
-og:image: /sims/school-day-comparison-timeline/school-day-comparison-timeline.png
-twitter:image: /sims/school-day-comparison-timeline/school-day-comparison-timeline.png
+image: sims/school-day-comparison-timeline/school-day-comparison-timeline.png
+og:image: sims/school-day-comparison-timeline/school-day-comparison-timeline.png
+twitter:image: sims/school-day-comparison-timeline/school-day-comparison-timeline.png
 social:
    cards: false
 quality_score: 0

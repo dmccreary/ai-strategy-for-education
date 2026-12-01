@@ -510,7 +510,7 @@ Type: chart
 </details>
 
 !!! mascot-encourage "Sage Encourages Your Analysis"
-    ![Sage encouraging](../../img/mascot/encourage.png){ class="mascot-admonition-img" }
+    ![Sage encouraging](../../img/mascot/encouraging.png){ class="mascot-admonition-img" }
     Assessing which level your current textbook platforms actually reach — not which level they are marketed as — is a valuable strategic exercise. Pull up your current edtech contracts, identify what data each system stores about students, and ask: does this platform have an LRS? Does it generate content or select from a fixed pool? The answers will tell you exactly where you are on the five-level scale.
 
 ## What the Content Revolution Means for Leaders

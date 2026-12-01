@@ -246,7 +246,7 @@ Responsible AI in education requires explicitly evaluating how candidate AI tool
 Transparency and explainability matter in education for three reasons. First, teachers who understand why the AI made a recommendation can evaluate whether it is appropriate and override it when their knowledge of the student suggests otherwise. Second, students who understand how AI recommendations about their learning path are generated can engage with them critically and provide feedback. Third, families who understand how AI systems affect their children's educational experience can make informed decisions about participation.
 
 !!! mascot-encourage "This Is Hard — And Worth It"
-    ![Sage encouraging](../../img/mascot/encourage.png){ class="mascot-admonition-img" }
+    ![Sage encouraging](../../img/mascot/encouraging.png){ class="mascot-admonition-img" }
     This chapter covers the most difficult terrain in the course. Bias, privacy law, hallucination risk, skill atrophy, and academic integrity are genuinely complex challenges — and working through them does not eliminate them. But leaders who understand these risks and build governance structures that actively manage them are in a fundamentally stronger position than those who discover them after a crisis. This work is worth doing before the problem appears.
 
 !!! mascot-celebration "Sage Celebrates Your Progress"
