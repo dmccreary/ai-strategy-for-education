@@ -71,16 +71,20 @@ capstone strategic planning exercise.
   the METR capability curve, the idea funnel, and the AI governance lifecycle.
 - **Chapter reference lists** — curated citations and further-reading links for all 13
   chapters.
-- **Built with MkDocs Material** — clean, responsive, mobile-friendly design with
-  full-text search.
+- **Built with MkDocs Material** (also builds with Zensical, the Rust-based
+  successor to MkDocs from the same team) — clean, responsive, mobile-friendly
+  design with full-text search.
 
 ## Running Locally
 
 ```bash
 git clone https://github.com/dmccreary/ai-strategy-for-education.git
 cd ai-strategy-for-education
-pip install mkdocs-material
+pip install mkdocs-material   # the established builder
 mkdocs serve
+# or:
+pip install zensical          # the new one
+zensical serve
 ```
 
 Visit [http://127.0.0.1:8000/ai-strategy-for-education/](http://127.0.0.1:8000/ai-strategy-for-education/)
